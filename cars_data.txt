@@ -1,0 +1,2 @@
+Car 1;Benz;Hybrid;3000.0;Reserved
+Car 2;BMW;Hybrid;2000.0;Available
